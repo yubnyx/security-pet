@@ -1,0 +1,29 @@
+{
+  "name": "보안 데일리",
+  "short_name": "보안 데일리",
+  "description": "하루에 하나씩 유명한 보안 사고를 읽고 퀴즈를 맞혀 펫을 키우는 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6fd",
+  "theme_color": "#f7f6fd",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
